@@ -1,1 +1,1 @@
-console.log("father details")
+console.log("mother details")
